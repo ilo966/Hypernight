@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.nonienpai.hyperglass"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.nonienpai.hyperglass"
         minSdk = 31
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
@@ -58,6 +58,5 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.datastore:datastore-preferences:1.1.2")
 
-    // Xposed / LSPosed API
     compileOnly("de.robv.android.xposed:api:82")
 }
