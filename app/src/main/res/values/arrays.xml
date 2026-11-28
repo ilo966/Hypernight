@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.ss.android.ugc.trill</item>
+        <item>com.zhiliaoapp.musically</item>
+        <item>com.miui.gallery</item>
+        <item>com.android.thememanager</item>
+        <item>com.android.deskclock</item>
+        <item>com.google.android.apps.youtube.music</item>
+        <item>com.whatsapp</item>
+        <item>com.instagram.android</item>
+        <item>com.google.android.youtube</item>
+        <item>com.anthropic.claude</item>
+        <item>org.telegram.messenger</item>
+        <item>com.twitter.android</item>
+        <item>com.reddit.frontpage</item>
+        <item>com.spotify.music</item>
+        <item>com.android.chrome</item>
+        <item>com.android.settings</item>
+    </string-array>
+</resources>
